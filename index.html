@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mijn geliefde vrouw — Monic</title>
+  <meta name="description" content="Een cadeau-boekje over Monic: liefde, Amsterdam, Toela, familie en thuis." />
+  <meta property="og:title" content="Mijn geliefde vrouw" />
+  <meta property="og:description" content="Een klein boekje over Monic." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/cover-main.webp" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar" aria-label="Book navigation">
+    <a class="brand" href="#cover" data-i18n="title">Mijn geliefde vrouw</a>
+    <nav class="topnav">
+      <a href="#toc" data-i18n="menu">Hoofdstukken</a>
+      <button class="lang is-active" data-lang="nl">NL</button>
+      <button class="lang" data-lang="ru">RU</button>
+      <button class="lang" data-lang="en">EN</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <section id="cover" class="cover-screen" aria-label="Book cover">
+      <div class="cover-bg"></div>
+      <div class="cover-vignette"></div>
+      <div class="cover-card">
+        <div class="ornament">❦</div>
+        <p class="cover-kicker" data-cover="kicker">Een cadeau-boekje</p>
+        <h1 data-cover="title">Mijn geliefde vrouw</h1>
+        <p class="cover-sub" data-cover="subtitle">een klein boekje over Monic</p>
+        <p class="cover-intro" data-cover="intro">Een liefdesverhaal dat bijna elf jaar geleden begon.</p>
+        <button class="read-btn" id="readBook" data-i18n="read">Lees het boek</button>
+      </div>
+      <div class="scroll-hint">⌄</div>
+    </section>
+
+    <section id="toc" class="toc-section">
+      <div class="toc-bg"></div>
+      <div class="toc-inner">
+        <p class="section-eyebrow" data-i18n="heroNote">Een cadeau-boekje</p>
+        <h2 data-i18n="toc">Inhoud</h2>
+        <div id="tocGrid" class="toc-grid"></div>
+      </div>
+    </section>
+
+    <div id="chapters"></div>
+  </main>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
